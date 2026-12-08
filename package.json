@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Voice AI hotline in Bahasa Indonesia for small businesses (UMKM) — Twilio Conversation Relay + Gemini. Twilio Voice AI Hackathon 2027, Track 1.","engines":{"node":">=20"},"license":"MIT","main":"server.js","name":"twilio-umkm-hotline","scripts":{"start":"node server.js","test":"node test/test-relay-sim.js"},"version":"0.1.0"}

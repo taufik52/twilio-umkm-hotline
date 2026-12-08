@@ -1,0 +1,22 @@
+name: twilio-umkm-hotline
+services:
+  - type: web
+    name: twilio-umkm-hotline
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      - key: RELAY_ENABLED
+        value: "true"
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: SHOP_NAME
+        value: Toko Berkah Jaya
+      - key: SHOP_HOURS
+        value: 08:00-21:00 WIB
+      # Set these as secrets in the Render dashboard (do not commit):
+      # TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, GEMINI_API_KEY, OWNER_KEY
